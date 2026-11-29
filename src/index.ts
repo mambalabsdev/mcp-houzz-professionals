@@ -214,7 +214,7 @@ server.registerTool(
       "Search the Houzz directory for home services professionals by category and city, such as general contractors in Denver, CO. Returns one row per professional with name, phone, address, rating, review count, typical job cost, Houzz profile link, and any website or social links the professional listed.",
     annotations: {
       title: "Find Houzz professionals",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,
