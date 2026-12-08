@@ -1,0 +1,25 @@
+{
+  "name": "mcp-houzz-professionals",
+  "version": "1.0.4",
+  "description": "MCP server for Houzz Professionals Directory: contractors and home services pros by category and city from Houzz.",
+  "mcpServers": {
+    "mcp-houzz-professionals": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-houzz-professionals"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
