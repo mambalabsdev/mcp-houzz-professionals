@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-houzz-professionals"
+        "@mambalabsdev/mcp-houzz-professionals@1.0.4"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"
