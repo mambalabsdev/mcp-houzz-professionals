@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Houzz Professionals Directory actor on Apify. Houzz home services pros as rows.
 
+![Houzz Professionals Directory output sample](docs/screenshots/houzz-professionals.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
