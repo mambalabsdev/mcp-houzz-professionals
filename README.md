@@ -85,6 +85,7 @@ Every buyer facing input of the actor. Omitted inputs take the actor's own defau
 | `max_results_per_search` | number | no | Professional rows to return for each category and place, or each URL, counting sponsored cards when they are included. Houzz lists 15 organic professionals a page. Default 15, maximum 1500. |
 | `include_sponsored` | boolean | no | yes (default) returns the paid placements Houzz mixes into the results, labeled sponsored and without a rank. no returns organic results only. |
 | `dedupe` | boolean | no | yes (default) returns each professional once per run, so a professional found by two searches, or shown again as a sponsored card on a later page, is charged once. no returns it again each time, charged each time. |
+| `check_website` | boolean | no | true opens each professional's own website once and adds website_reachable and site_email, the first contact email on its homepage. No extra charge; adds a few seconds per professional with a website. Default false. |
 | `max_charge_usd` | number | no | Optional. The run stops before a charge that would pass this amount. Summary rows are always returned. |
 
 ## Pricing
